@@ -82,8 +82,7 @@ To update, pull the latest script and run it again.
 | Option + A S D W | Move left, down, right, up |
 | Option + Shift + A S D W | Move and take the focused window along |
 | 3-finger tap | Raise all floating windows |
-| 3-finger drag | focused window move (OmniWM)|
-| 2-finger drag | focused window resize (OmniWM)|
+| 3-finger drag | focused window move (OmniWM feature)|
 | Option + T | New Terminal window |
 | Option + F | New Finder window |
 | Option + E | New Safari window |

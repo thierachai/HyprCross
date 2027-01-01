@@ -41,6 +41,7 @@ Swipe with four fingers or press Option + W/A/S/D. The menu bar shows five dots,
 6. Use layout algorithm: Dwindle
 7. Go to Layout > Dwindle and turn off smart split.
 8. Go to advanced > Enable IPC
+   
 In case you already had OmniWM installed make sure to unassign anything that uses the shortcuts as seen in the controls section below (example: Option + T)
 
 ## MacOS settings

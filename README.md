@@ -1,12 +1,15 @@
 # HyprCross
 
 ## What is HyprCross?
-HyprCross works hand in hand with OmniWM to create a 2D workspace grid which can be navigated by touchpad gestures or option + WASD. Due to chronic gamer hand position disorder this feels intuitive and can be done with 1 hand without looking.
-Due to the cross layout of 5 workspaces you can use spatial memory and consistent habits to instantly move to the correct workspace. No matter which workspace you need to get to it takes 1 or 2 swipes, thats the benefit of a cross shape. To get the least swipes of 1 place your main work in the middle workspace.
+HyprCross works hand in hand with OmniWM to create a 2D workspace grid which can be navigated by touchpad gestures or option + WASD. Due to chronic gamer hand position disorder this feels intuitive and can be done with 1 hand.
+Due to the cross layout of 5 workspaces you can use spatial memory and consistent habits to instantly move to the correct workspace. Workspace travel always takes 1 or 2 swipes, thats the benefit of a cross shape. To get the least swipes place your main work in the middle workspace.
 This project would not be possible without OmniWM, big thanks.
 
 ## Why is HyprCross created?
-I used to work on linux arch with hyprland with custom quickshell on a 13 inch razerbook. Due to the small screen and having many applications open at the same time I noticed that I got more lost in the workspaces. It should be so simple and logical you can navigate 100% directly to the correct workspace where your app is located without thinking. I was planning on getting a M1 macbook simply to run arch with hyprland but then I saw those compromises again and got thinking, why all this effort, if I can recreate my arch experience on Mac I would be getting a lot of Mac benefits along and enjoy the great hardware I payed for. So here we are.
+I used to work on linux arch with hyprland with custom quickshell on a 13 inch razerbook. Due to the small screen and having many applications open at the same time I noticed that I got lost in the workspaces. 
+When I used Linear or grid layout workspaces they both made me spend too much time looking for my application instead of actually working.
+Workspaces should be so simple that you spend 0% thinking about it and instantly start moving toward the workspace by reflex (spatial memory), that's why HyprCross is created.
+I was planning on getting a M1 macbook simply to run arch with hyprland but then I saw those compromises and this time it was too much so I started thinking, why all this effort, if I can recreate my arch experience on Mac then I get all these extra's I do love about mac like keychain, trackpad, speakers, battery life, etc.. So here we are.
 
 ## What does HyprCross do
 HyprCross adds a cross of five workspaces to the [OmniWM](https://github.com/BarutSRB/OmniWM) window manager on macOS, with a live, interruptible slide between them.
@@ -31,7 +34,7 @@ Swipe with four fingers or press Option + W/A/S/D. The menu bar shows five dots,
 1. Install OmniWM via brew and provide permissions as required.
 2. Setup your monitor arrangement
 3. Setup workspace 1-5 on Main and optionally 6 for your secondary monitor.
-4. In mouse and trackpad settings only enable Move windows with 3 finders and Resize windows with 2 finders
+4. In mouse and trackpad settings only enable Move windows with 3 fingers and Resize windows with 2 fingers
 5. In mouse and trackpad at the top go to Mouse and focus, enable: Enable focus follows mouse
 6. Use layout algorithm: Dwindle
 7. Go to Layout > Dwindle and turn off smart split.
@@ -98,18 +101,6 @@ WS_CENTER=5 WS_LEFT=4 WS_RIGHT=6 WS_UP=2 WS_DOWN=8 bash build-hyprcross-omniwm.s
 | Swipe sensitivity, animation speed, tap timing | `enum Feel` |
 | Apps opened by Option + T / F / E | `launchList` |
 | Moving stray windows to the middle | `gatherStrayWindows` |
-
-## Recommended settings
-
-- **OmniWM → Hotkeys:** unassign anything that uses the shortcuts above, such as Option + T.
-
-## Limitations
-
-- The slide works on the main display only.
-- Only Option + Q guards against macOS jumping to another workspace after a close.
-- Trackpad input uses Apple's private `MultitouchSupport` framework, so a macOS update could break it.
-- OmniWM changes quickly, and a new release could change the commands HyprCross relies on.
-- It was developed around one personal setup. Expect rough edges.
 
 ## What the script does to your Mac
 

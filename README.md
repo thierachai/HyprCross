@@ -21,6 +21,8 @@ HyprCross adds a cross of five workspaces to the [OmniWM](https://github.com/Bar
 ```
 
 Swipe with four fingers or press Option + W/A/S/D. The menu bar shows five dots, with a bigger dot where you are.
+<img width="39" height="29" alt="image" src="https://github.com/user-attachments/assets/e47061f7-9e22-4945-aec8-13483d1f65c5" />
+
 
 ## Requirements
 

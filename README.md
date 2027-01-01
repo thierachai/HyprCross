@@ -3,7 +3,7 @@
 ## What is HyprCross?
 HyprCross works hand in hand with OmniWM to create a 2D workspace grid which can be navigated by touchpad gestures or option + WASD. Due to chronic gamer hand position disorder this feels intuitive and can be done with 1 hand.
 Due to the cross layout of 5 workspaces you can use spatial memory and consistent habits to instantly move to the correct workspace. Workspace travel always takes 1 or 2 swipes, thats the benefit of a cross shape. To get the least swipes place your main work in the middle workspace.
-This project would not be possible without OmniW and smooth-spaces, big thanks.
+This project would not be possible without OmniWM and smooth-spaces, big thanks.
 
 ## Why is HyprCross created?
 I used to work on linux arch with hyprland with custom quickshell on a 13 inch razerbook. Due to the small screen and having many applications open at the same time I noticed that I got lost in the workspaces. 

@@ -22,6 +22,7 @@ Swipe with four fingers or press Option + W/A/S/D. The menu bar shows five dots,
 ## Requirements
 
 - An Apple Silicon Mac (Intel Macs are not supported)
+- A trackpad if you want the gestures (recommended)
 - macOS 27 or later, as required by current OmniWM releases
 - [OmniWM](https://github.com/BarutSRB/OmniWM)
 
@@ -29,11 +30,12 @@ Swipe with four fingers or press Option + W/A/S/D. The menu bar shows five dots,
 
 1. Install OmniWM via brew and provide permissions as required.
 2. Setup your monitor arrangement
-3. Setup workspace 1-5 on Main and 6 for your secondary
+3. Setup workspace 1-5 on Main and optionally 6 for your secondary monitor.
 4. In mouse and trackpad settings only enable Move windows with 3 finders and Resize windows with 2 finders
 5. In mouse and trackpad at the top go to Mouse and focus, enable: Enable focus follows mouse
 6. Use layout algorithm: Dwindle
 7. Go to Layout > Dwindle and turn off smart split.
+8. Go to advanced > Enable IPC
 In case you already had OmniWM installed make sure to unassign anything that uses the shortcuts as seen in the controls section below (example: Option + T)
 
 ## MacOS settings
@@ -52,13 +54,17 @@ Make sure OmniWM is running first. The script compiles the app, installs it in `
 
 Then:
 
-1. A pop up for access request will appear > allow it.
+1. A pop up for access request for Screen & System Audio Recording will appear > allow it.
 2. Also in Privacy and security > System and app protection override > add Hyprcross and override all.
 3. Allow control of Terminal, Finder and Safari when you first use their shortcuts. (1 time only)
 4. Choose **Start at Login** from the HyprCross menu bar icon.
 
 To update, pull the latest script and run it again.
 
+## Why Hyprcross needs these permissions
+| Permission | Why HyprCross needs it |
+| System & App Protection Override (on macOS 27.0–27.2: Device Control and Data Access) | Controls other apps' windows and blocks scrolling during swipes |
+| Screen & System Audio Recording | Takes the window pictures for the slide animation |
 
 ## Controls
 
@@ -68,8 +74,8 @@ To update, pull the latest script and run it again.
 | Option + A S D W | Move left, down, right, up |
 | Option + Shift + A S D W | Move and take the focused window along |
 | 3-finger tap | Raise all floating windows |
-| 3-finger drag on a focussed window to move window |
-| 2-finger drag on a focussed window to resize window |
+| 3-finger drag | focused window move (OmniWM)|
+| 2-finger drag | focused window resize (OmniWM)|
 | Option + T | New Terminal window |
 | Option + F | New Finder window |
 | Option + E | New Safari window |

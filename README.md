@@ -86,8 +86,6 @@ To update, pull the latest script and run it again.
 | Option + E | New Safari window |
 | Option + Q | Close the window, or quit the app if it was its only window (Finder keeps running) |
 
-These shortcuts are global. They replace the characters Option normally types with those keys (Option + E is the accent key on many layouts).
-
 ## Configuration (optional)
 
 **Workspace numbers** (middle, left, right, up, down). Pass them on every build:

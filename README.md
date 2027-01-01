@@ -65,7 +65,9 @@ Then:
 To update, pull the latest script and run it again.
 
 ## Why Hyprcross needs these permissions
+
 | Permission | Why HyprCross needs it |
+| --- | --- |
 | System & App Protection Override (on macOS 27.0–27.2: Device Control and Data Access) | Controls other apps' windows and blocks scrolling during swipes |
 | Screen & System Audio Recording | Takes the window pictures for the slide animation |
 

@@ -129,4 +129,4 @@ Finally, delete *HyprCross Local Signing* (certificate and key) in Keychain Acce
 ## Credits
 
 - [OmniWM](https://github.com/BarutSRB/OmniWM), the window manager underneath
-- [smooth-spaces](https://github.com/iruom/smooth-spaces), for the measured formula of the macOS Dock's slide
+- [smooth-spaces](https://github.com/iruom/smooth-spaces), for the measured motion of the native macOS desktop swipe.

@@ -119,7 +119,6 @@ WS_CENTER=5 WS_LEFT=4 WS_RIGHT=6 WS_UP=2 WS_DOWN=8 bash build-hyprcross-omniwm.s
 | `~/Library/Caches/HyprCross-wallpaper.jpg` | Cached wallpaper, written while running |
 | Login keychain | A self-signed certificate, *HyprCross Local Signing*, so permissions survive rebuilds |
 
-It also stops a running copy of HyprCross, and resets HyprCross's own privacy permissions if the app's signature changed. It does not edit your OmniWM configuration.
 
 ## Uninstall
 

@@ -1,11 +1,5 @@
 # HyprCross
 
-
-## Workspace demo
-https://github.com/user-attachments/assets/9b982b85-d7b7-4e3b-97c5-5e699b5128fd
-
-
-
 ## What is HyprCross?
 HyprCross works with OmniWM to create a 2D workspace grid, navigated with touchpad gestures or Option + WASD. Thanks to chronic gamer hand position disorder, it feels intuitive and works one-handed.
 
@@ -19,6 +13,12 @@ I used to run Arch Linux with Hyprland and a custom Quickshell setup on a 13-inc
 Workspaces should be so simple that you don't think about them at all: you move by reflex, using spatial memory. That's why I made HyprCross.
 
 HyprCross focuses on creating a desktop-like working experience, packed with quality-of-life features.
+
+## Demo
+
+
+https://github.com/user-attachments/assets/6c528d97-db6c-4e91-90ad-bb08d9c78218
+
 
 ## What does HyprCross do
 HyprCross adds a cross of five workspaces to the [OmniWM](https://github.com/BarutSRB/OmniWM) window manager on macOS, with a live, interruptible slide between them.

@@ -14,18 +14,6 @@ Workspaces should be so simple that you don't think about them at all: you move 
 
 HyprCross focuses on creating a desktop-like working experience, packed with quality-of-life features.
 
-## Showcase
-
-
-https://github.com/user-attachments/assets/6c528d97-db6c-4e91-90ad-bb08d9c78218
-
-
-
-https://github.com/user-attachments/assets/b4c10cc0-5cd6-49e7-9609-b146e3d172f2
-
-
-
-
 ## What does HyprCross do
 HyprCross adds a cross of five workspaces to the [OmniWM](https://github.com/BarutSRB/OmniWM) window manager on macOS, with a live, interruptible slide between them.
 
@@ -37,9 +25,6 @@ HyprCross adds a cross of five workspaces to the [OmniWM](https://github.com/Bar
 
 Swipe with four fingers or press Option + W/A/S/D. The menu bar shows five dots, with a bigger dot where you are.
 
-
-https://github.com/user-attachments/assets/61377d31-d4c3-4de6-b1fe-cb1b3fb31279
-
 ## Features
 - Cross grid workspace layout
 - Same swipe animation as MacOS (thanks to smooth-spaces)
@@ -47,6 +32,30 @@ https://github.com/user-attachments/assets/61377d31-d4c3-4de6-b1fe-cb1b3fb31279
 - No unwanted sudden workspace changes. (No image flash!)
 - add a 3 finger gesture without breaking the swipe gesture.
 - Quickly raise lost float windows with a 3 finger tap on touchpad.
+
+
+### Moving around workspaces with touchpad gestures
+
+https://github.com/user-attachments/assets/6c528d97-db6c-4e91-90ad-bb08d9c78218
+
+### Moving around workspaces with keyboard shortcut 
+
+https://github.com/user-attachments/assets/b4c10cc0-5cd6-49e7-9609-b146e3d172f2
+
+### Bring lost float windows back with 3 finger tap gesture
+
+https://github.com/user-attachments/assets/c5b7eef3-42ff-4883-a4ad-b71658b263af
+
+### Move window with 3 finger gesture and use shortcut to move to new workspace
+
+https://github.com/user-attachments/assets/b1d65e30-5961-41b0-bb75-49ba56fd9fe3
+
+
+*the 3 finger drag to move window gesture is a OmniWM feature, I showcase it works together with 4 finger gesture without any issue*
+
+### The workspace indicator small and effective
+
+https://github.com/user-attachments/assets/bc6a2361-efad-479c-be86-cc64bd05b3d1
   
 
 ## Requirements

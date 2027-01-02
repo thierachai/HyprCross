@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/b3a040f9-e1c1-4d60-9be1-882ca31e1637
+
 # HyprCross
 
 ## What is HyprCross?
@@ -14,10 +18,16 @@ Workspaces should be so simple that you don't think about them at all: you move 
 
 HyprCross focuses on creating a desktop-like working experience, packed with quality-of-life features.
 
-## Demo
+## Showcase
 
 
 https://github.com/user-attachments/assets/6c528d97-db6c-4e91-90ad-bb08d9c78218
+
+
+
+https://github.com/user-attachments/assets/b4c10cc0-5cd6-49e7-9609-b146e3d172f2
+
+
 
 
 ## What does HyprCross do

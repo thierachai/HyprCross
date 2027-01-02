@@ -1,21 +1,24 @@
 # HyprCross
 
 
-
+## Workspace demo
 https://github.com/user-attachments/assets/9b982b85-d7b7-4e3b-97c5-5e699b5128fd
 
 
 
 ## What is HyprCross?
-HyprCross works hand in hand with OmniWM to create a 2D workspace grid which can be navigated by touchpad gestures or option + WASD. Due to chronic gamer hand position disorder this feels intuitive and can be done with 1 hand.
-Due to the cross layout of 5 workspaces you can use spatial memory and consistent habits to instantly move to the correct workspace. Workspace travel always takes 1 or 2 swipes, thats the benefit of a cross shape. To get the least swipes place your main work in the middle workspace.
-This project would not be possible without OmniWM and smooth-spaces, big thanks.
+HyprCross works with OmniWM to create a 2D workspace grid, navigated with touchpad gestures or Option + WASD. Thanks to chronic gamer hand position disorder, it feels intuitive and works one-handed.
 
-## Why is HyprCross created?
-I used to work on linux arch with hyprland with custom quickshell on a 13 inch razerbook. Due to the small screen and having many applications open at the same time I noticed that I got lost in the workspaces. 
-When I used Linear or grid layout workspaces they both made me spend too much time looking for my application instead of actually working.
-Workspaces should be so simple that you spend 0% thinking about it and instantly start moving toward the workspace by reflex (spatial memory), that's why HyprCross is created.
-I was planning on getting a M1 macbook simply to run arch with hyprland but then I saw those compromises and this time it was too much so I started thinking, why all this effort, if I can recreate my arch experience on Mac then I get all these extra's I do love about mac like keychain, trackpad, speakers, battery life, etc.. So here we are.
+Five workspaces in a cross shape let you rely on spatial memory: any workspace is just 1 or 2 swipes away. Put your main work in the middle for the fewest swipes.
+
+Big thanks to OmniWM and smooth-spaces, which made this project possible.
+
+## Why was HyprCross created?
+I used to run Arch Linux with Hyprland and a custom Quickshell setup on a 13-inch Razer Book. With a small screen and many apps open, I kept getting lost in my workspaces. Linear and grid layouts both had me spending more time looking for apps than working.
+
+Workspaces should be so simple that you don't think about them at all: you move by reflex, using spatial memory. That's why I made HyprCross.
+
+HyprCross focuses on creating a desktop-like working experience, packed with quality-of-life features.
 
 ## What does HyprCross do
 HyprCross adds a cross of five workspaces to the [OmniWM](https://github.com/BarutSRB/OmniWM) window manager on macOS, with a live, interruptible slide between them.
@@ -31,7 +34,14 @@ Swipe with four fingers or press Option + W/A/S/D. The menu bar shows five dots,
 
 https://github.com/user-attachments/assets/61377d31-d4c3-4de6-b1fe-cb1b3fb31279
 
-
+## Features
+- Cross grid workspace layout
+- Same swipe animation as MacOS (thanks to smooth-spaces)
+- Touchpad swipe movement is 1:1 with animation.
+- No unwanted sudden workspace changes. (No image flash!)
+- add a 3 finger gesture without breaking the swipe gesture.
+- Quickly raise lost float windows with a 3 finger tap on touchpad.
+  
 
 ## Requirements
 
@@ -42,21 +52,21 @@ https://github.com/user-attachments/assets/61377d31-d4c3-4de6-b1fe-cb1b3fb31279
 
 ## OmniWM setup
 
-1. Install OmniWM via brew and provide permissions as required.
-2. Setup your monitor arrangement
-3. Setup workspace 1-5 on Main and optionally 6 for your secondary monitor.
-4. In mouse and trackpad settings only enable Move windows with 3 fingers
-5. In mouse and trackpad at the top go to Mouse and focus, enable: Enable focus follows mouse
-6. Use layout algorithm: Dwindle
-7. Go to Layout > Dwindle and turn off smart split.
-8. Go to advanced > Enable IPC
+1. Install OmniWM via brew and provide permissions as required. (mandatory)
+2. Setup your monitor arrangement. (mandatory)
+3. Setup workspace 1-5 on Main and optionally 6 for your secondary monitor. (mandatory)
+4. In mouse and trackpad settings only enable Move windows with 3 fingers. (optional)
+5. In mouse and trackpad at the top go to Mouse and focus, enable: Enable focus follows mouse (optional)
+6. Use layout algorithm: Dwindle (optional)
+7. Go to Layout > Dwindle and turn off smart split. (optional)
+8. Go to advanced > Enable IPC (mandatory)
    
 In case you already had OmniWM installed make sure to unassign anything that uses the shortcuts as seen in the controls section below (example: Option + T)
 
 ## MacOS settings
-1. In trackpad settings > more gestures > disable everything here
-2. In Desktop and dock > enable Displays have separate spaces
-3. In Desktop and dock > enable automatically hide and show the dock
+1. In trackpad settings > more gestures > disable everything here (mandatory)
+2. In Desktop and dock > enable Displays have separate spaces (mandatory)
+3. In Desktop and dock > enable automatically hide and show the dock (optional)
 
 ## Installing HyprCross
 ```bash
@@ -66,6 +76,7 @@ bash build-hyprcross-omniwm.sh
 ```
 
 Make sure OmniWM is running first. The script compiles the app, installs it in `~/Applications` and starts it.
+Or start it via spotlight > HyprCross.
 
 Then:
 
@@ -133,6 +144,7 @@ tccutil reset All local.hyprcross
 ```
 
 Finally, delete *HyprCross Local Signing* (certificate and key) in Keychain Access.
+
 
 ## Credits
 

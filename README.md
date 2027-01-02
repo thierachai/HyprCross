@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/b3a040f9-e1c1-4d60-9be1-882ca31e1637
-
 # HyprCross
 
 ## What is HyprCross?
